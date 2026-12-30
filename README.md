@@ -22,6 +22,10 @@ Dodatek do **World of Warcraft Wrath of the Lich King 3.3.5a** (build 12340). La
 
 Do gry kopiuje sie tylko wewnetrzny folder [BystanderAtlas](BystanderAtlas).
 
+## Zmiany w 1.1.1
+
+- Naprawione: po schowaniu interfejsu (Alt+Z, mapa na caly ekran) otwarte okno przestawalo samo przechodzic do instancji i do bossa w celu, a `/batlas tekst` zamykalo je zamiast szukac.
+
 ## Zmiany w 1.1.0
 
 - Nowy wyglad okien: ciemna stal z czerwona krawedzia, wspolny dla wszystkich dodatkow Bystander. Dzialanie bez zmian.

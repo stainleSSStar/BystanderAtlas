@@ -57,6 +57,9 @@ for from, to in pairs(ns.pages) do good(to, from) end
 assert(not ns.win:IsShown())
 SlashCmdList.BYSTANDERATLAS("")
 assert(ns.win:IsShown() and ns.shown)
+-- Alt+Z albo mapa na caly ekran: gra wola OnHide, choc okno samo nie jest schowane i zaraz wroci
+UIParent.shown = false ns.win.scripts.OnHide(ns.win) UIParent.shown = true
+assert(ns.win:IsShown() and ns.shown, "po Alt+Z okno dalej jest otwarte")
 same(UISpecialFrames[1], "BystanderAtlasFrame")
 SlashCmdList.BYSTANDERATLAS("")
 assert(not ns.win:IsShown() and not ns.shown)

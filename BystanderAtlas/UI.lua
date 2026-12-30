@@ -602,7 +602,8 @@ function ns.InitUI()
     win:SetScript("OnDragStop", savePlace)
     win:SetScript("OnSizeChanged", function() ns.dirty = true end)
     win:SetScript("OnHide", function()
-        if not ns.shown then return end
+        -- Alt+Z albo mapa schowaly caly interfejs: okno samo zostaje otwarte i zaraz wroci
+        if win:IsShown() or not ns.shown then return end
         ns.shown = nil
         if ns.menu then ns.menu:Hide() end
         GameTooltip:Hide()

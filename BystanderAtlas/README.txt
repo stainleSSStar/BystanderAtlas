@@ -1,4 +1,4 @@
-BystanderAtlas 1.0.0 - WoW 3.3.5a
+BystanderAtlas 1.1.0 - WoW 3.3.5a
 
 Mapy instancji z zaznaczonymi bossami, a obok ich loot. Zastepuje Atlas i AtlasLoot, nie potrzebuje ich.
 

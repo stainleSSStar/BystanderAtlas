@@ -22,6 +22,11 @@ Dodatek do **World of Warcraft Wrath of the Lich King 3.3.5a** (build 12340). La
 
 Do gry kopiuje sie tylko wewnetrzny folder [BystanderAtlas](BystanderAtlas).
 
+## Zmiany w 1.1.0
+
+- Nowy wyglad okien: ciemna stal z czerwona krawedzia, wspolny dla wszystkich dodatkow Bystander. Dzialanie bez zmian.
+- Nazwa na liscie AddOns jest czerwono-zlota.
+
 ## Testy
 
 ```

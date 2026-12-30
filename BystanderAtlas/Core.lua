@@ -18,7 +18,7 @@ ns.defaults = {
 }
 
 function ns.Print(msg)
-    DEFAULT_CHAT_FRAME:AddMessage("|cffff3333BystanderAtlas:|r " .. msg)
+    DEFAULT_CHAT_FRAME:AddMessage("|cffff2a2aBystander|r|cffffb02eAtlas|r: " .. msg)
 end
 
 -- ITEM_QUALITY_COLORS w 3.3.5a nie ma wpisu dla kazdej jakosci (np. 7)

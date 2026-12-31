@@ -47,3 +47,7 @@ Mapy i legendy: Atlas - Dan Gilbert, Arith Hsu, Atlas Team; autorzy map podpisan
 (m.in. dubca7, Niflheim, Daviesh, Mottie, Adric, wowguru.com).
 Tabele lootu: AtlasLoot - Hegarol, Daviesh, Lag i zespol AtlasLoot.
 Zmiany wobec oryginalu: mapy zapisane jako DXT1, znaczniki wyliczone od nowa, tabele zlaczone i przepisane na wlasny format.
+
+MOTYWY OKIEN
+W opcjach dodatku pozycja "Motyw" przechodzi miedzy klasyczna oprawa a piecioma neonowymi:
+Cyjan, Roz, Limonka, Fiolet, Bursztyn. Wybor zapisuje sie w ustawieniach.

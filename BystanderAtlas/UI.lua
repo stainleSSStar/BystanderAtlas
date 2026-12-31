@@ -505,6 +505,7 @@ local function options()
             db.scale = (s > 140 and 70 or s) / 100
             place()
         end },
+        { text = "Motyw: " .. ns.Metal.ThemeName(), keep = true, func = function() ns.Metal.NextTheme(db) end },
         { text = "Zapomnij zabitych bossow", func = ns.ForgetDead },
         { text = "Domyslne polozenie i rozmiar", func = ns.ResetWindow },
     }

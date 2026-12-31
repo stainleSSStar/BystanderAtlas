@@ -49,3 +49,10 @@ GPL w wersji 2 lub nowszej ([LICENSE.txt](LICENSE.txt)), tak jak zrodla:
 
 - [Atlas](https://github.com/AtlasMods): mapy i legendy. Dan Gilbert, Arith Hsu, Atlas Team; autorzy map sa podpisani na obrazkach.
 - AtlasLoot 5.11.04: tabele lootu. Hegarol, Daviesh, Lag i zespol AtlasLoot.
+
+## Motywy okien
+
+W opcjach dodatku jest teraz pozycja **Motyw**. Klikniecie przechodzi miedzy klasyczna
+stalowo-czerwona oprawa a piecioma neonowymi motywami: Cyjan, Roz, Limonka, Fiolet i Bursztyn.
+Motyw zmienia tlo okien, ramki, belke tytulowa, przyciski, pola wyboru i kolor podpowiedzi;
+wybor zapisuje sie w ustawieniach dodatku.

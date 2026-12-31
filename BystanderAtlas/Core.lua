@@ -14,11 +14,11 @@ ns.defaults = {
     all = true,             -- znaczniki wejsc i postaci, nie tylko bossow
     tip = true,             -- zrodlo w opisach przedmiotow w calej grze
     dead = true,            -- zabici bossowie wyszarzeni
-    minimap = true, minimapAngle = 200,
+    minimap = true, minimapAngle = 200, theme = "classic",
 }
 
 function ns.Print(msg)
-    DEFAULT_CHAT_FRAME:AddMessage("|cffff2a2aBystander|r|cffffb02eAtlas|r: " .. msg)
+    DEFAULT_CHAT_FRAME:AddMessage("|cff" .. ns.Metal.Hex() .. "Bystander|r|cff" .. ns.Metal.Hex(true) .. "Atlas|r: " .. msg)
 end
 
 -- ITEM_QUALITY_COLORS w 3.3.5a nie ma wpisu dla kazdej jakosci (np. 7)
@@ -120,6 +120,7 @@ function events.ADDON_LOADED(name)
     if not ns.instances[db.inst] then db.inst = ns.defaults.inst end
     char.wish, char.dead = char.wish or {}, char.dead or {}
     ns.db, ns.char = db, char
+    ns.Metal.UseTheme(db)
     ns.InitUI()
     ns.InitTip()
 end

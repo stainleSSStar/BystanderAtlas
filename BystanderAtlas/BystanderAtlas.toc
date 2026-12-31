@@ -1,7 +1,7 @@
 ## Interface: 30300
 ## Title: |cffff2a2aBystander|r|cffffb02eAtlas|r
 ## Notes: Mapy instancji z zaznaczonymi bossami polaczone z ich lootem. Wyszukiwarka, lista zyczen, zawody, zestawy, PvP i reputacje.
-## Version: 1.2.0
+## Version: 1.3.0
 ## X-License: GPL-2.0-or-later (LICENSE.txt)
 ## X-Credits: Atlas (Dan Gilbert, Arith Hsu, Atlas Team), AtlasLoot (Hegarol, Daviesh, Lag i zespol)
 ## SavedVariables: BystanderAtlasDB

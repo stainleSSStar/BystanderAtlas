@@ -1,4 +1,10 @@
-BystanderAtlas 1.1.1 - WoW 3.3.5a
+BystanderAtlas 1.3.1 - WoW 3.3.5a
+
+PRISM WINDOW THEMES
+Pryzmat: Aurora, Pryzmat: Orbity, Pryzmat: Fala: three matching rounded themes
+for all eight Bystander addons, including their configuration panels.
+Choose the same theme name in each addon. They are the first three choices
+after the classic theme. Restart the game after copying the new textures.
 
 Mapy instancji z zaznaczonymi bossami, a obok ich loot. Zastepuje Atlas i AtlasLoot, nie potrzebuje ich.
 
